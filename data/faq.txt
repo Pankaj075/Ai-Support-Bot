@@ -1,0 +1,217 @@
+Q: What are your working hours?
+A: Our support team is available Monday to Saturday, 9 AM to 6 PM IST.
+
+Q: How do I reset my password?
+A: Go to the login page, click Forgot Password, enter your registered email, and follow the link sent to your inbox.
+
+Q: What is your refund policy?
+A: We offer full refunds within 7 days of purchase. After 7 days, only store credit is available.
+
+Q: How do I track my order?
+A: Log in to your account, go to My Orders, and click Track beside your order.
+
+Q: How do I contact customer support?
+A: You can reach us at support@company.com or call +91-9000000000 during working hours.
+
+Q: Do you offer EMI options?
+A: Yes, EMI is available on orders above Rs. 3000 through select banks. Choose EMI at checkout.
+
+Q: How long does delivery take?
+A: Standard delivery takes 5–7 business days. Express delivery takes 2–3 business days.
+
+Q: Can I change my delivery address after placing an order?
+A: Address changes are possible only within 2 hours of placing the order. Contact support immediately.
+
+Q: What payment methods do you accept?
+A: We accept UPI, credit/debit cards, net banking, and cash on delivery.
+
+Q: How do I cancel my order?
+A: Orders can be cancelled from My Orders section within 24 hours of placement.
+
+Q: काम के घंटे क्या हैं?
+A: हमारी सपोर्ट टीम सोमवार से शनिवार, सुबह 9 बजे से शाम 6 बजे तक उपलब्ध है।
+
+Q: पासवर्ड कैसे रीसेट करें?
+A: लॉगिन पेज पर जाएं, Forgot Password पर क्लिक करें, अपना ईमेल डालें और लिंक फॉलो करें।
+
+Q: रिफंड पॉलिसी क्या है?
+A: खरीद के 7 दिनों के भीतर पूरा रिफंड मिलता है। उसके बाद केवल स्टोर क्रेडिट उपलब्ध है।
+
+Q: ऑर्डर कैसे ट्रैक करें?
+A: अकाउंट में लॉगिन करें, My Orders में जाएं और Track पर क्लिक करें।
+
+Q: कस्टमर सपोर्ट से कैसे संपर्क करें?
+A: support@company.com पर ईमेल करें या +91-9000000000 पर कॉल करें।
+
+Q: क्या EMI उपलब्ध है?
+A: हां, Rs. 3000 से ऊपर के ऑर्डर पर चुनिंदा बैंकों के माध्यम से EMI उपलब्ध है।
+
+Q: डिलीवरी में कितना समय लगता है?
+A: सामान्य डिलीवरी में 5-7 कार्य दिवस और एक्सप्रेस डिलीवरी में 2-3 कार्य दिवस लगते हैं।
+
+Q: क्या डिलीवरी एड्रेस बदल सकते हैं?
+A: ऑर्डर देने के 2 घंटे के भीतर ही पता बदलना संभव है। तुरंत सपोर्ट से संपर्क करें।
+
+Q: What payment methods do you accept?
+A: We accept UPI, credit/debit cards, net banking, and cash on delivery.
+
+Q: कौन से पेमेंट तरीके स्वीकार किए जाते हैं?
+A: हम UPI, क्रेडिट/डेबिट कार्ड, नेट बैंकिंग और कैश ऑन डिलीवरी स्वीकार करते हैं।
+
+Q: Hi
+A: Hello , how may i help you?
+
+Q: Hello
+A: Hello , how may i help you?
+
+Q: ऑर्डर कैसे कैंसिल करें?
+A: ऑर्डर देने के 24 घंटे के भीतर My Orders सेक्शन से कैंसिल किया जा सकता है।
+
+Q: How do I create an account?
+A: Click Sign Up on the homepage, enter your name, email and phone number, and verify your email to activate your account.
+
+Q: अकाउंट कैसे बनाएं?
+A: होमपेज पर Sign Up पर क्लिक करें, अपना नाम, ईमेल और फोन नंबर डालें और ईमेल वेरीफाई करें।
+
+Q: How do I update my profile information?
+A: Log in to your account, go to Settings, click Edit Profile, update your details and click Save.
+
+Q: प्रोफाइल कैसे अपडेट करें?
+A: अकाउंट में लॉगिन करें, Settings में जाएं, Edit Profile पर क्लिक करें और जानकारी अपडेट करें।
+
+Q: What is the minimum order value?
+A: The minimum order value is Rs. 199 for standard delivery and Rs. 499 for express delivery.
+
+Q: न्यूनतम ऑर्डर वैल्यू क्या है?
+A: सामान्य डिलीवरी के लिए न्यूनतम ऑर्डर Rs. 199 और एक्सप्रेस डिलीवरी के लिए Rs. 499 है।
+
+Q: Do you deliver outside India?
+A: Currently we deliver only within India. International shipping will be available soon.
+
+Q: क्या भारत के बाहर डिलीवरी होती है?
+A: अभी हम केवल भारत में डिलीवरी करते हैं। जल्द ही अंतर्राष्ट्रीय शिपिंग उपलब्ध होगी।
+
+Q: How do I apply a coupon code?
+A: Add items to your cart, proceed to checkout, enter your coupon code in the promo code box and click Apply.
+
+Q: कूपन कोड कैसे लगाएं?
+A: कार्ट में आइटम जोड़ें, चेकआउट पर जाएं, प्रोमो कोड बॉक्स में कूपन कोड डालें और Apply पर क्लिक करें।
+
+Q: My coupon code is not working?
+A: Check if the coupon has expired, meets the minimum order value, and is applicable to the items in your cart. Contact support if the issue persists.
+
+Q: कूपन कोड काम नहीं कर रहा?
+A: जांचें कि कूपन एक्सपायर तो नहीं हुआ, न्यूनतम ऑर्डर वैल्यू पूरी है और कार्ट के आइटम पर लागू होता है।
+
+Q: How do I return a product?
+A: Go to My Orders, select the order, click Return, choose the reason and schedule a pickup. Refund will be processed within 5-7 days.
+
+Q: प्रोडक्ट कैसे वापस करें?
+A: My Orders में जाएं, ऑर्डर चुनें, Return पर क्लिक करें, कारण चुनें और पिकअप शेड्यूल करें। 5-7 दिनों में रिफंड मिलेगा।
+
+Q: What is the warranty on products?
+A: All electronics come with a 1-year manufacturer warranty. Other products have a 6-month warranty unless stated otherwise.
+
+Q: प्रोडक्ट की वारंटी क्या है?
+A: सभी इलेक्ट्रॉनिक्स पर 1 साल की निर्माता वारंटी है। अन्य प्रोडक्ट पर 6 महीने की वारंटी है।
+
+Q: How do I claim warranty?
+A: Contact our support team with your order ID and product details. We will guide you through the warranty claim process.
+
+Q: वारंटी क्लेम कैसे करें?
+A: अपने ऑर्डर ID और प्रोडक्ट विवरण के साथ सपोर्ट टीम से संपर्क करें। हम वारंटी क्लेम प्रक्रिया में मदद करेंगे।
+
+Q: Is my payment information secure?
+A: Yes, all payments are processed through secure encrypted gateways. We never store your card details.
+
+Q: क्या पेमेंट जानकारी सुरक्षित है?
+A: हां, सभी पेमेंट सुरक्षित एन्क्रिप्टेड गेटवे से होती हैं। हम आपके कार्ड की जानकारी कभी स्टोर नहीं करते।
+
+Q: My payment failed but amount was deducted?
+A: If payment failed but amount was deducted, it will be automatically refunded within 5-7 business days. Contact support with your transaction ID.
+
+Q: पेमेंट फेल हुई लेकिन पैसे कट गए?
+A: अगर पेमेंट फेल हुई लेकिन पैसे कटे, तो 5-7 कार्य दिवसों में अपने आप वापस आ जाएंगे। ट्रांजेक्शन ID के साथ सपोर्ट से संपर्क करें।
+
+Q: How do I delete my account?
+A: Go to Settings, scroll to bottom, click Delete Account and confirm. Note that this action is permanent and cannot be undone.
+
+Q: अकाउंट कैसे डिलीट करें?
+A: Settings में जाएं, नीचे स्क्रॉल करें, Delete Account पर क्लिक करें और कन्फर्म करें। यह स्थायी है और पूर्ववत नहीं किया जा सकता।
+
+Q: How do I change my email address?
+A: Go to Settings, click Edit Profile, update your email and verify the new email address via the confirmation link sent to it.
+
+Q: ईमेल एड्रेस कैसे बदलें?
+A: Settings में जाएं, Edit Profile पर क्लिक करें, ईमेल अपडेट करें और नए ईमेल पर आए लिंक से वेरीफाई करें।
+
+Q: How do I change my phone number?
+A: Go to Settings, click Edit Profile, update your phone number and verify it with the OTP sent to the new number.
+
+Q: फोन नंबर कैसे बदलें?
+A: Settings में जाएं, Edit Profile पर क्लिक करें, फोन नंबर अपडेट करें और नए नंबर पर आए OTP से वेरीफाई करें।
+
+Q: Do you have a mobile app?
+A: Yes, our app is available on Google Play Store and Apple App Store. Search for our company name and install it for free.
+
+Q: क्या मोबाइल ऐप उपलब्ध है?
+A: हां, हमारा ऐप Google Play Store और Apple App Store पर उपलब्ध है। कंपनी का नाम सर्च करें और मुफ्त में इंस्टॉल करें।
+
+Q: How do I report a damaged product?
+A: Take a photo of the damaged product, go to My Orders, click Report Issue, upload the photo and describe the damage. We will resolve it within 48 hours.
+
+Q: डैमेज प्रोडक्ट की रिपोर्ट कैसे करें?
+A: डैमेज प्रोडक्ट की फोटो लें, My Orders में जाएं, Report Issue पर क्लिक करें, फोटो अपलोड करें। हम 48 घंटों में समाधान करेंगे।
+
+Q: Can I place a bulk order?
+A: Yes, for bulk orders above Rs. 50000 contact our business team at business@company.com for special pricing and dedicated support.
+
+Q: बल्क ऑर्डर कैसे दें?
+A: Rs. 50000 से ऊपर के बल्क ऑर्डर के लिए business@company.com पर संपर्क करें। विशेष मूल्य और समर्पित सपोर्ट मिलेगा।
+
+Q: How do I subscribe to newsletters?
+A: Scroll to the bottom of our homepage and enter your email in the newsletter subscription box and click Subscribe.
+
+Q: न्यूज़लेटर सब्सक्राइब कैसे करें?
+A: होमपेज के नीचे जाएं और न्यूज़लेटर बॉक्स में अपना ईमेल डालें और Subscribe पर क्लिक करें।
+
+Q: How do I unsubscribe from emails?
+A: Click the Unsubscribe link at the bottom of any email we have sent you or go to Settings and turn off email notifications.
+
+Q: ईमेल से अनसब्सक्राइब कैसे करें?
+A: हमारे किसी भी ईमेल के नीचे Unsubscribe लिंक पर क्लिक करें या Settings में जाकर ईमेल नोटिफिकेशन बंद करें।
+
+Q: What are your shipping charges?
+A: Standard shipping is free on orders above Rs. 499. Below Rs. 499 a flat fee of Rs. 49 is charged. Express shipping costs Rs. 99.
+
+Q: शिपिंग चार्ज क्या हैं?
+A: Rs. 499 से ऊपर के ऑर्डर पर स्टैंडर्ड शिपिंग मुफ्त है। Rs. 499 से कम पर Rs. 49 लगता है। एक्सप्रेस शिपिंग Rs. 99 है।
+
+Q: How do I save items to wishlist?
+A: Click the heart icon on any product to add it to your wishlist. Access your wishlist from My Account section.
+
+Q: विशलिस्ट में कैसे सेव करें?
+A: किसी भी प्रोडक्ट पर दिल के आइकन पर क्लिक करें। My Account सेक्शन से अपनी विशलिस्ट देखें।
+
+Q: Is cash on delivery available?
+A: Yes, cash on delivery is available on orders up to Rs. 10000 in most pin codes across India.
+
+Q: कैश ऑन डिलीवरी उपलब्ध है?
+A: हां, भारत के अधिकांश पिन कोड में Rs. 10000 तक के ऑर्डर पर कैश ऑन डिलीवरी उपलब्ध है।
+Q: Hi
+A: Hello! How can I help you today?
+
+Q: Hello
+A: Hi there! What can I assist you with?
+
+Q: Hey
+A: Hey! How can I help you?
+
+Q: Hii
+A: Hello! How may I assist you today?
+
+Q: Can you help me
+A: Of course! I am here to help. Please tell me your question.
+
+Q: What services do you provide
+A: We provide e-commerce support including order tracking, refunds, payments, delivery, account management and more. What do you need help with?

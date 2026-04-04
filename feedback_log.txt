@@ -1,0 +1,5 @@
+up | Q: How do I reset my password? | A: Go to the login page, click Forgot Password, enter your registered email, and follow the link sent to your inbox.
+up | Q: how can i contact you | A: You can reach us at support@company.com or call +91-9000000000 during working hours.
+down | Q: मेरा पासवर्ड कैसे reset करें? | A: हिंदी में उत्तर: Go to the login page, click Forgot Password, enter your registered email, and follow the link sent to your inbox.
+down | Q: Is cash on delivery available | A: Address changes are possible only within 2 hours of placing the order. Contact support immediately.
+up | Q: How do I track my order? | A: Log in to your account, go to My Orders, and click Track beside your order.
