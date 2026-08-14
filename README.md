@@ -1,3 +1,4 @@
+<img width="712" height="806" alt="AI ChatBot" src="https://github.com/user-attachments/assets/16eed6bc-3187-4498-860c-3e41b3364c89" />
 # AI-Powered Multilingual Customer Support Chatbot
 
 An intelligent customer support chatbot that answers user queries using semantic search over a custom FAQ knowledge base. Supports Hindi and English. Built without any paid APIs — runs completely free.
